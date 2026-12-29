@@ -1,7 +1,6 @@
 # Greetings, I'm Wafa 👋
 
-I'm a Grade 12 student in Toronto, Canada, learning to build software that helps
-people learn. I'm especially interested in AI, cybersecurity and data.
+I'm a Grade 12 student in Toronto, Canada, learning to build software that people can use in their day-to-day lives. I'm especially interested in AI, cybersecurity, and creative projects.
 
 ## 🔧 Projects
 
@@ -25,6 +24,7 @@ people learn. I'm especially interested in AI, cybersecurity and data.
 ## 📚 Currently learning
 
 - Self-studying a variety of different CS-related topics, such as data structure implementations.
+- Completed CS50x (Oct 2026).
 
 <!--
 **c-wafa-r/c-wafa-r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
